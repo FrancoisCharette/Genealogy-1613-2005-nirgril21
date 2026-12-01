@@ -1,0 +1,1035 @@
+{
+ "site_url": "https://francoischarette.github.io/Genealogy-1613-2005-nirgril21/",
+ "playlists": {
+  "Deux vies en parallèle": "PLdDn2FLtua8o",
+  "Marie-Anna Caron et les Caron": "PLXPSsIkm_6Ow",
+  "Charles Consigny et Ézilda Côté": "PLeljbaRmsQjA",
+  "La guerre de Charles, 1914–1919": "PLTAEoof2IV2k",
+  "Archives — actes civils et religieux": "PLagNkO8cUUyc",
+  "Le reposoir et la première communion": "PLH4_u-EkD6lI",
+  "Les générations Charette — Introduction": "PLIt0QezEtgfM",
+  "Charette, génération 1 — Mathieu Choret, l’ancêtre": "PLATLaE-yWlLs",
+  "Charette, génération 2 — Pierre le cadet Choret": "PLALtV2dRVwUI",
+  "Charette, génération 3 — Pierre Choret": "PLJ_1d50CTrBw",
+  "Charette, génération 4 — Pierre Chauret": "PLRJeHWamOzpc",
+  "Charette, génération 5 — Jean-Baptiste": "PLfZycM-p3LTQ",
+  "Charette, génération 6 — Jacques": "PLFE5D4vOnZlc",
+  "Charette, génération 7 — Jacques": "PLaEIJcatBrUQ",
+  "Charette, générations 8 et 9 — Les deux Alphonse": "PLXDlMOopS774",
+  "Charette, génération 10 — Rosario Charette et Marie-Anna Caron": "PLBcQe16RWS6g",
+  "Charette, générations 11 à 14 — Gérard Charette et ses descendants": "PLAp7jhjDLWYA"
+ },
+ "site_playlists": {
+  "charette/index.html": [
+   "Les générations Charette — Introduction",
+   "Charette, générations 11 à 14 — Gérard Charette et ses descendants"
+  ],
+  "charettegen1/index.html": [
+   "Charette, génération 1 — Mathieu Choret, l’ancêtre"
+  ],
+  "charettegen2/index.html": [
+   "Charette, génération 2 — Pierre le cadet Choret"
+  ],
+  "charettegen3/index.html": [
+   "Charette, génération 3 — Pierre Choret"
+  ],
+  "charettegen4/index.html": [
+   "Charette, génération 4 — Pierre Chauret"
+  ],
+  "charettegen5/index.html": [
+   "Charette, génération 5 — Jean-Baptiste"
+  ],
+  "charettegen6/index.html": [
+   "Charette, génération 6 — Jacques"
+  ],
+  "charettegen7/index.html": [
+   "Charette, génération 7 — Jacques"
+  ],
+  "charettegen8-9/index.html": [
+   "Charette, générations 8 et 9 — Les deux Alphonse"
+  ],
+  "charettegen10/index.html": [
+   "Charette, génération 10 — Rosario Charette et Marie-Anna Caron"
+  ],
+  "charettegen11/index.html": [
+   "Charette, générations 11 à 14 — Gérard Charette et ses descendants"
+  ],
+  "archives_zone/index.html": [
+   "Archives — actes civils et religieux"
+  ],
+  "caron/index.html": [
+   "Marie-Anna Caron et les Caron"
+  ],
+  "consigny_2/index.html": [
+   "Charles Consigny et Ézilda Côté"
+  ],
+  "guerre-charles/index.html": [
+   "La guerre de Charles, 1914–1919"
+  ],
+  "2vies/index.html": [
+   "Deux vies en parallèle"
+  ],
+  "communion/index.html": [
+   "Le reposoir et la première communion"
+  ],
+  "reposoir2/reposoir2.htm": [
+   "Le reposoir et la première communion"
+  ]
+ },
+ "videos": [
+  {
+   "id": "glS7zvZ3wr8",
+   "title": "01 - Marie-Anna, son enfance",
+   "playlist": "Marie-Anna Caron et les Caron",
+   "pages": [
+    "caron/index.html",
+    "caron/enfance.htm"
+   ]
+  },
+  {
+   "id": "JIO_hcft_z8",
+   "title": "02 - Son époux Rosario, leur vie et leur époque (1re partie)",
+   "playlist": "Marie-Anna Caron et les Caron",
+   "pages": [
+    "caron/rosario.htm"
+   ]
+  },
+  {
+   "id": "ifd4f6lOo9s",
+   "title": "03 - Son époux Rosario, leur vie et leur époque (2e partie)",
+   "playlist": "Marie-Anna Caron et les Caron",
+   "pages": [
+    "caron/rosario.htm",
+    "caron/rosariomar.htm",
+    "caron/rosifille.htm",
+    "caron/rosigr.htm"
+   ]
+  },
+  {
+   "id": "umb1zEvWw64",
+   "title": "04 - Marie-Anna, veuve et grand-mère",
+   "playlist": "Marie-Anna Caron et les Caron",
+   "pages": [
+    "caron/marie-anna.htm"
+   ]
+  },
+  {
+   "id": "lb9aA_8ORgE",
+   "title": "05 - Sa mère, Alphonsine Gagnon",
+   "playlist": "Marie-Anna Caron et les Caron",
+   "pages": [
+    "caron/alphonsine.htm",
+    "caron/alphmar.htm"
+   ]
+  },
+  {
+   "id": "_OWPY4qZ3Z4",
+   "title": "06 - Sa grand-mère, Ombéline Dionne",
+   "playlist": "Marie-Anna Caron et les Caron",
+   "pages": [
+    "caron/ombeline.htm"
+   ]
+  },
+  {
+   "id": "hhAgJRhnt5k",
+   "title": "07 - Trois familles-souches - les Caron",
+   "playlist": "Marie-Anna Caron et les Caron",
+   "pages": [
+    "caron/ancetres.htm",
+    "caron/caron.htm"
+   ]
+  },
+  {
+   "id": "xTKYdmBaXD4",
+   "title": "08 - Les Gagnon",
+   "playlist": "Marie-Anna Caron et les Caron",
+   "pages": [
+    "caron/gagnon.htm"
+   ]
+  },
+  {
+   "id": "C74GWEvlv1k",
+   "title": "09 - Les Dionne (1re partie)",
+   "playlist": "Marie-Anna Caron et les Caron",
+   "pages": [
+    "caron/dionne.htm"
+   ]
+  },
+  {
+   "id": "QqCGpetrhKg",
+   "title": "10 - Les Dionne (2e partie)",
+   "playlist": "Marie-Anna Caron et les Caron",
+   "pages": [
+    "caron/dionne.htm"
+   ]
+  },
+  {
+   "id": "VKG-iDUYCtc",
+   "title": "11 - Le Bas du Fleuve",
+   "playlist": "Marie-Anna Caron et les Caron",
+   "pages": [
+    "caron/capstignace.htm",
+    "caron/rivouelle.htm",
+    "caron/pocatiere.htm",
+    "caron/stpacome.htm",
+    "caron/pistoles.htm"
+   ]
+  },
+  {
+   "id": "85-J-eiTe48",
+   "title": "01 - La famille de Charles Consigny",
+   "playlist": "Charles Consigny et Ézilda Côté",
+   "pages": [
+    "consigny_2/index.html"
+   ]
+  },
+  {
+   "id": "Xp3AfqEzPHw",
+   "title": "02 - La famille d'Ézilda Côté",
+   "playlist": "Charles Consigny et Ézilda Côté",
+   "pages": [
+    "consigny_2/FAM_COTE.HTM"
+   ]
+  },
+  {
+   "id": "9A2wQq06YJ8",
+   "title": "03 - Charles et Ézilda",
+   "playlist": "Charles Consigny et Ézilda Côté",
+   "pages": [
+    "consigny_2/VIE.HTM"
+   ]
+  },
+  {
+   "id": "C6IFodVpY5A",
+   "title": "04 - La Grande Guerre - documents et cartes de 1919",
+   "playlist": "Charles Consigny et Ézilda Côté",
+   "pages": [
+    "consigny_2/GUERRE1.HTM",
+    "consigny_2/GUERRE2.HTM",
+    "consigny_2/GUERRE3.HTM",
+    "consigny_2/NAMURCP1.HTM",
+    "consigny_2/NAMURCP2.HTM",
+    "consigny_2/NAMURCP3.HTM",
+    "consigny_2/FRANCECP.HTM",
+    "consigny_2/RIPON.HTM",
+    "consigny_2/francine2.htm"
+   ]
+  },
+  {
+   "id": "PYoXeODTmH8",
+   "title": "05 - Les cartes de Charles, 1920–1941",
+   "playlist": "Charles Consigny et Ézilda Côté",
+   "pages": [
+    "consigny_2/PAIX1.HTM",
+    "consigny_2/PAIX2.HTM",
+    "consigny_2/PAIX3.HTM",
+    "consigny_2/PAIX4.HTM",
+    "consigny_2/ENG.HTM",
+    "consigny_2/kingston4.htm",
+    "consigny_2/QUEBEC.HTM",
+    "consigny_2/NOIX1.HTM",
+    "consigny_2/NOIX2.HTM",
+    "consigny_2/NOIX3.HTM",
+    "consigny_2/kingston1.htm",
+    "consigny_2/kingston2.htm",
+    "consigny_2/kingston3.htm",
+    "consigny_2/certdeces.htm",
+    "consigny_2/LIVRE.HTM"
+   ]
+  },
+  {
+   "id": "oWXyrHwGTqU",
+   "title": "06 - Le 2179 Létourneux",
+   "playlist": "Charles Consigny et Ézilda Côté",
+   "pages": [
+    "consigny_2/2179.HTM",
+    "consigny_2/francine1.htm"
+   ]
+  },
+  {
+   "id": "45QUL6D676Y",
+   "title": "07 - Leur descendance",
+   "playlist": "Charles Consigny et Ézilda Côté",
+   "pages": [
+    "consigny_2/descendance.HTM",
+    "consigny_2/album_gilles.htm"
+   ]
+  },
+  {
+   "id": "mrynq5c7FUw",
+   "title": "08 - Photos des lieux par Francine",
+   "playlist": "Charles Consigny et Ézilda Côté",
+   "pages": [
+    "consigny_2/francine.htm",
+    "consigny_2/francine3.htm"
+   ]
+  },
+  {
+   "id": "OJwAPLenb7o",
+   "title": "09 - Généalogie des Consigny",
+   "playlist": "Charles Consigny et Ézilda Côté",
+   "pages": [
+    "consigny_2/arbre_genealogique.htm"
+   ]
+  },
+  {
+   "id": "-Qvz3GBWIBE",
+   "title": "01 - La der des ders",
+   "playlist": "La guerre de Charles, 1914–1919",
+   "pages": [
+    "guerre-charles/index.html",
+    "guerre-charles/resume.htm",
+    "guerre-charles/documents.htm"
+   ]
+  },
+  {
+   "id": "k99HxnyfgBc",
+   "title": "02 - 1914 — Soldat pour le roi et l’empire",
+   "playlist": "La guerre de Charles, 1914–1919",
+   "pages": [
+    "guerre-charles/1914.htm",
+    "guerre-charles/1914_2.htm"
+   ]
+  },
+  {
+   "id": "HqVM-IoS3M4",
+   "title": "03 - 1915 — La guerre de tranchées (1re partie)",
+   "playlist": "La guerre de Charles, 1914–1919",
+   "pages": [
+    "guerre-charles/1915.htm"
+   ]
+  },
+  {
+   "id": "lOm939tHL1Y",
+   "title": "04 - 1915 — La guerre de tranchées (2e partie)",
+   "playlist": "La guerre de Charles, 1914–1919",
+   "pages": [
+    "guerre-charles/1915.htm",
+    "guerre-charles/1915_2.htm"
+   ]
+  },
+  {
+   "id": "TZUYRYF-p2Q",
+   "title": "05 - 1916 — La guerre devient une croisade",
+   "playlist": "La guerre de Charles, 1914–1919",
+   "pages": [
+    "guerre-charles/1916.htm",
+    "guerre-charles/1916_2.htm"
+   ]
+  },
+  {
+   "id": "54oQOJ6BgJc",
+   "title": "06 - 1917 — La guerre des artilleurs",
+   "playlist": "La guerre de Charles, 1914–1919",
+   "pages": [
+    "guerre-charles/1917.htm",
+    "guerre-charles/1917_2.htm"
+   ]
+  },
+  {
+   "id": "P8HB6Qd2-BU",
+   "title": "07 - 1918 — De Vimy à Bonn",
+   "playlist": "La guerre de Charles, 1914–1919",
+   "pages": [
+    "guerre-charles/1918.htm",
+    "guerre-charles/1918_2.htm"
+   ]
+  },
+  {
+   "id": "fuJNcwtukUY",
+   "title": "08 - 1919 — Le retour au pays",
+   "playlist": "La guerre de Charles, 1914–1919",
+   "pages": [
+    "guerre-charles/1919.htm"
+   ]
+  },
+  {
+   "id": "2PwIq42JwWo",
+   "title": "01 - Les actes de nos premiers ancêtres Choret",
+   "playlist": "Archives — actes civils et religieux",
+   "pages": [
+    "archives_zone/index.html"
+   ]
+  },
+  {
+   "id": "BT5rwpbN4dI",
+   "title": "02 - Alphonse Charette père et Rosianne Miron",
+   "playlist": "Archives — actes civils et religieux",
+   "pages": [
+    "archives_zone/page2.htm"
+   ]
+  },
+  {
+   "id": "sPz_SHQLh-0",
+   "title": "03 - Les lignées Lavoie et Comtois",
+   "playlist": "Archives — actes civils et religieux",
+   "pages": [
+    "archives_zone/page3.htm",
+    "archives_zone/page6.htm"
+   ]
+  },
+  {
+   "id": "3kupUP9DJ2M",
+   "title": "04 - Charles Consigny et Ézilda Côté",
+   "playlist": "Archives — actes civils et religieux",
+   "pages": [
+    "archives_zone/page4.htm",
+    "archives_zone/page5.htm"
+   ]
+  },
+  {
+   "id": "2shv8kpbcPQ",
+   "title": "05 - Actes divers concernant nos premiers ancêtres",
+   "playlist": "Archives — actes civils et religieux",
+   "pages": [
+    "archives_zone/page7.htm"
+   ]
+  },
+  {
+   "id": "lDs0C-RGRa4",
+   "title": "01 - Le reposoir",
+   "playlist": "Le reposoir et la première communion",
+   "pages": [
+    "reposoir2/reposoir2.htm",
+    "reposoir2/PAGESHTM/famillelavoie.htm",
+    "reposoir2/PAGESHTM/ruestphilippe.htm",
+    "reposoir2/PAGESHTM/STAIME.HTM"
+   ]
+  },
+  {
+   "id": "HeBqIEVrv_U",
+   "title": "02 - La première communion",
+   "playlist": "Le reposoir et la première communion",
+   "pages": [
+    "communion/index.html",
+    "communion/MAJ2/reception1.htm",
+    "communion/MAJ2/AEGLISE.HTM",
+    "communion/MAJ2/avparents.htm",
+    "communion/MAJ2/avgrandpere.htm",
+    "communion/MAJ2/avparrain.htm",
+    "communion/MAJ2/avcousins.htm",
+    "communion/MAJ2/GATEAU.HTM",
+    "communion/MAJ2/AVONCLES.HTM",
+    "communion/HTM/lumina_charette.htm",
+    "communion/HTM/irene_charette.htm",
+    "communion/HTM/ROSARIO.HTM",
+    "communion/HTM/alexandre_charette.htm",
+    "communion/HTM/laurentia.htm",
+    "communion/HTM/argentine.htm",
+    "communion/HTM/Marie-Anna_Caron.htm",
+    "communion/HTM/ANTONIO.HTM",
+    "communion/HTM/THERESE.HTM",
+    "communion/HTM/BENOIT.HTM",
+    "communion/HTM/GERARD.HTM",
+    "communion/HTM/ROSAIRE.HTM",
+    "communion/HTM/Jean-Noel.htm",
+    "communion/HTM/Ghislaine.htm",
+    "communion/HTM/DIANE.HTM",
+    "communion/HTM/Jacqueline.htm",
+    "communion/HTM/NICOLE.HTM",
+    "communion/HTM/ANDRE.HTM",
+    "communion/HTM/Christiane.htm",
+    "communion/HTM/FRANCINE.HTM",
+    "communion/HTM/LUCIE.HTM",
+    "communion/MAJ2/GILLES.HTM",
+    "communion/HTM/Marie_St-Antoine.htm",
+    "communion/HTM/Fernand_St-Antoine.htm",
+    "communion/HTM/SUZANNE.HTM",
+    "communion/HTM/ROBERT.HTM",
+    "communion/HTM/GILLES.HTM",
+    "communion/HTM/CELINE.HTM",
+    "communion/HTM/MARTIN.HTM",
+    "communion/HTM/DENIS.HTM",
+    "communion/HTM/FRANCOIS.HTM",
+    "communion/HTM/CLAUDE.HTM",
+    "communion/HTM/CHANTAL.HTM",
+    "communion/MAJ3/confirmation.htm"
+   ]
+  },
+  {
+   "id": "ITQL2ztCFUE",
+   "title": "01 - Le parchemin des générations",
+   "playlist": "Les générations Charette — Introduction",
+   "pages": [
+    "charette/index.html",
+    "charette/sources.htm"
+   ]
+  },
+  {
+   "id": "Ihj35yysDG8",
+   "title": "02 - Le 17e siècle, celui de Mathieu Choret (1re partie)",
+   "playlist": "Les générations Charette — Introduction",
+   "pages": [
+    "charette/actu_17e/actu.htm"
+   ]
+  },
+  {
+   "id": "njyS0vdqrAs",
+   "title": "03 - Le 17e siècle, celui de Mathieu Choret (2e partie)",
+   "playlist": "Les générations Charette — Introduction",
+   "pages": [
+    "charette/actu_17e/actu.htm"
+   ]
+  },
+  {
+   "id": "_pz5H6eJUcU",
+   "title": "04 - Le 17e siècle, celui de Mathieu Choret (3e partie)",
+   "playlist": "Les générations Charette — Introduction",
+   "pages": [
+    "charette/actu_17e/actu.htm"
+   ]
+  },
+  {
+   "id": "uBCp1neCQQc",
+   "title": "05 - Le 17e siècle, celui de Mathieu Choret (4e partie)",
+   "playlist": "Les générations Charette — Introduction",
+   "pages": [
+    "charette/actu_17e/actu.htm"
+   ]
+  },
+  {
+   "id": "ABH8z2KjGvc",
+   "title": "01 - Mathieu Choret, l’ancêtre",
+   "playlist": "Charette, génération 1 — Mathieu Choret, l’ancêtre",
+   "pages": [
+    "charettegen1/index.html",
+    "charettegen1/accueil.htm",
+    "charettegen1/cle1.htm"
+   ]
+  },
+  {
+   "id": "_ByqJkQlQn4",
+   "title": "02 - La France entre enfin dans la course",
+   "playlist": "Charette, génération 1 — Mathieu Choret, l’ancêtre",
+   "pages": [
+    "charettegen1/cle2.htm"
+   ]
+  },
+  {
+   "id": "DxF0ACZX8aY",
+   "title": "03 - Québec au temps de Mathieu Choret",
+   "playlist": "Charette, génération 1 — Mathieu Choret, l’ancêtre",
+   "pages": [
+    "charettegen1/cle3.htm"
+   ]
+  },
+  {
+   "id": "VaEkaqiZkJs",
+   "title": "04 - Les origines de Mathieu en France",
+   "playlist": "Charette, génération 1 — Mathieu Choret, l’ancêtre",
+   "pages": [
+    "charettegen1/origines.htm"
+   ]
+  },
+  {
+   "id": "E8D819K1fa4",
+   "title": "05 - L’engagé - première présence en Nouvelle-France",
+   "playlist": "Charette, génération 1 — Mathieu Choret, l’ancêtre",
+   "pages": [
+    "charettegen1/engage.htm"
+   ]
+  },
+  {
+   "id": "63TeW3b2aTM",
+   "title": "06 - Le mariage de Mathieu et Sébastienne Veillon",
+   "playlist": "Charette, génération 1 — Mathieu Choret, l’ancêtre",
+   "pages": [
+    "charettegen1/mariage.htm"
+   ]
+  },
+  {
+   "id": "1tsyYrXsI7Q",
+   "title": "07 - Le contrat de mariage",
+   "playlist": "Charette, génération 1 — Mathieu Choret, l’ancêtre",
+   "pages": [
+    "charettegen1/contrat.htm"
+   ]
+  },
+  {
+   "id": "C06Ecrf68Vc",
+   "title": "08 - Le voyage - la traversée de l’Atlantique en 1647 (1re partie)",
+   "playlist": "Charette, génération 1 — Mathieu Choret, l’ancêtre",
+   "pages": [
+    "charettegen1/voyage.htm"
+   ]
+  },
+  {
+   "id": "LqAkNDI2Zvk",
+   "title": "09 - Le voyage - la traversée de l’Atlantique en 1647 (2e partie)",
+   "playlist": "Charette, génération 1 — Mathieu Choret, l’ancêtre",
+   "pages": [
+    "charettegen1/voyage.htm"
+   ]
+  },
+  {
+   "id": "_DGWiYrJ7Zs",
+   "title": "10 - La famille, dans la seigneurie Notre-Dame-des-Anges (1re partie)",
+   "playlist": "Charette, génération 1 — Mathieu Choret, l’ancêtre",
+   "pages": [
+    "charettegen1/famille.htm"
+   ]
+  },
+  {
+   "id": "sF8ThnlSy5w",
+   "title": "11 - La famille, dans la seigneurie Notre-Dame-des-Anges (2e partie)",
+   "playlist": "Charette, génération 1 — Mathieu Choret, l’ancêtre",
+   "pages": [
+    "charettegen1/famille.htm"
+   ]
+  },
+  {
+   "id": "BBnvnK2u0EM",
+   "title": "12 - La concession d’une terre par les Pères",
+   "playlist": "Charette, génération 1 — Mathieu Choret, l’ancêtre",
+   "pages": [
+    "charettegen1/contrat1.htm"
+   ]
+  },
+  {
+   "id": "ZQgc0or4BGs",
+   "title": "13 - Le décès de Mathieu Choret",
+   "playlist": "Charette, génération 1 — Mathieu Choret, l’ancêtre",
+   "pages": [
+    "charettegen1/deces.htm"
+   ]
+  },
+  {
+   "id": "aDldNTMOyzI",
+   "title": "14 - Sébastienne, veuve, se remarie avec Pierre Aufroy",
+   "playlist": "Charette, génération 1 — Mathieu Choret, l’ancêtre",
+   "pages": [
+    "charettegen1/sebastienne.htm"
+   ]
+  },
+  {
+   "id": "Xifw5R4F9Wk",
+   "title": "15 - La descendance de Mathieu et Sébastienne",
+   "playlist": "Charette, génération 1 — Mathieu Choret, l’ancêtre",
+   "pages": [
+    "charettegen1/descendance.htm"
+   ]
+  },
+  {
+   "id": "4AtrGKAP5zo",
+   "title": "01 - Un gouvernement, des filles et un régiment",
+   "playlist": "Charette, génération 2 — Pierre le cadet Choret",
+   "pages": [
+    "charettegen2/index.html",
+    "charettegen2/enfance.htm"
+   ]
+  },
+  {
+   "id": "ev1A5CPtyRo",
+   "title": "02 - La famille de Pierre le cadet et de Marie-Anne Beaugis",
+   "playlist": "Charette, génération 2 — Pierre le cadet Choret",
+   "pages": [
+    "charettegen2/famille.htm"
+   ]
+  },
+  {
+   "id": "LkRpKry91zo",
+   "title": "03 - Descendance de Pierre le cadet Choret",
+   "playlist": "Charette, génération 2 — Pierre le cadet Choret",
+   "pages": [
+    "charettegen2/descendance.htm"
+   ]
+  },
+  {
+   "id": "Mj7PIi85A6M",
+   "title": "04 - Le Conseil souverain",
+   "playlist": "Charette, génération 2 — Pierre le cadet Choret",
+   "pages": [
+    "charettegen2/cle1.htm"
+   ]
+  },
+  {
+   "id": "WC7Cgh6-uAk",
+   "title": "05 - Les Filles du Roi",
+   "playlist": "Charette, génération 2 — Pierre le cadet Choret",
+   "pages": [
+    "charettegen2/cle2.htm"
+   ]
+  },
+  {
+   "id": "Ce9CZFzqntc",
+   "title": "06 - Le Régiment Carignan-Salières (1re partie)",
+   "playlist": "Charette, génération 2 — Pierre le cadet Choret",
+   "pages": [
+    "charettegen2/cle3.htm"
+   ]
+  },
+  {
+   "id": "xGSsKe2bE6I",
+   "title": "07 - Le Régiment Carignan-Salières (2e partie)",
+   "playlist": "Charette, génération 2 — Pierre le cadet Choret",
+   "pages": [
+    "charettegen2/cle3.htm"
+   ]
+  },
+  {
+   "id": "qF1cdoM2nXs",
+   "title": "01 - Pierre Choret, petit-fils de Mathieu (1re partie)",
+   "playlist": "Charette, génération 3 — Pierre Choret",
+   "pages": [
+    "charettegen3/index.html",
+    "charettegen3/enfance.htm"
+   ]
+  },
+  {
+   "id": "_uxZu42gnrQ",
+   "title": "02 - Pierre Choret, petit-fils de Mathieu (2e partie)",
+   "playlist": "Charette, génération 3 — Pierre Choret",
+   "pages": [
+    "charettegen3/enfance.htm"
+   ]
+  },
+  {
+   "id": "bp5IHDTcvn0",
+   "title": "03 - La vie de Pierre Choret",
+   "playlist": "Charette, génération 3 — Pierre Choret",
+   "pages": [
+    "charettegen3/vie.htm"
+   ]
+  },
+  {
+   "id": "VfnXVd7KNDo",
+   "title": "04 - Descendance de Pierre Choret et Angélique Turcot",
+   "playlist": "Charette, génération 3 — Pierre Choret",
+   "pages": [
+    "charettegen3/descendance.htm",
+    "charettegen3/cle1.htm"
+   ]
+  },
+  {
+   "id": "H3t03pdpaPk",
+   "title": "05 - Montréal, une ville importante (1re partie)",
+   "playlist": "Charette, génération 3 — Pierre Choret",
+   "pages": [
+    "charettegen3/cle2.htm"
+   ]
+  },
+  {
+   "id": "UOsauskPIkY",
+   "title": "06 - Montréal, une ville importante (2e partie)",
+   "playlist": "Charette, génération 3 — Pierre Choret",
+   "pages": [
+    "charettegen3/cle2.htm"
+   ]
+  },
+  {
+   "id": "yTIyVz2nkCE",
+   "title": "07 - Le foyer",
+   "playlist": "Charette, génération 3 — Pierre Choret",
+   "pages": [
+    "charettegen3/cle3.htm"
+   ]
+  },
+  {
+   "id": "HzaWVKr5E_o",
+   "title": "01 - Pierre (Jean-Pierre-François) Chauret",
+   "playlist": "Charette, génération 4 — Pierre Chauret",
+   "pages": [
+    "charettegen4/index.html"
+   ]
+  },
+  {
+   "id": "aHJH_qI2f-Y",
+   "title": "02 - La vie de Pierre (1re partie)",
+   "playlist": "Charette, génération 4 — Pierre Chauret",
+   "pages": [
+    "charettegen4/vie.htm"
+   ]
+  },
+  {
+   "id": "Wjj2A7piOVc",
+   "title": "03 - La vie de Pierre (2e partie)",
+   "playlist": "Charette, génération 4 — Pierre Chauret",
+   "pages": [
+    "charettegen4/vie.htm"
+   ]
+  },
+  {
+   "id": "gov4z_xDFo8",
+   "title": "04 - La descendance de Pierre",
+   "playlist": "Charette, génération 4 — Pierre Chauret",
+   "pages": [
+    "charettegen4/lemay.htm",
+    "charettegen4/descendance.htm",
+    "charettegen4/cle1.htm"
+   ]
+  },
+  {
+   "id": "VFiwKnwkDMM",
+   "title": "05 - La migration vers le Sault-au-Récollet",
+   "playlist": "Charette, génération 4 — Pierre Chauret",
+   "pages": [
+    "charettegen4/cle2.htm",
+    "charettegen4/cle3.htm"
+   ]
+  },
+  {
+   "id": "oeeLW9N8MVs",
+   "title": "01 - Jean-Baptiste - deux mariages, trois régimes, une grand-tante",
+   "playlist": "Charette, génération 5 — Jean-Baptiste",
+   "pages": [
+    "charettegen5/index.html"
+   ]
+  },
+  {
+   "id": "dOCXx37flGQ",
+   "title": "02 - Le sacrifice de Vaudreuil",
+   "playlist": "Charette, génération 5 — Jean-Baptiste",
+   "pages": [
+    "charettegen5/vaudreuil.htm"
+   ]
+  },
+  {
+   "id": "-GfIq4Zhfzw",
+   "title": "03 - Portrait d'un aristo perdu en Canada",
+   "playlist": "Charette, génération 5 — Jean-Baptiste",
+   "pages": [
+    "charettegen5/aristo.htm"
+   ]
+  },
+  {
+   "id": "mkLljPMfVL4",
+   "title": "04 - Bataille des plaines d'Abraham",
+   "playlist": "Charette, génération 5 — Jean-Baptiste",
+   "pages": [
+    "charettegen5/desastre.htm"
+   ]
+  },
+  {
+   "id": "ve9j8Snwoks",
+   "title": "05 - L'arbre d'ascendance de Marie-Joseph Lorain",
+   "playlist": "Charette, génération 5 — Jean-Baptiste",
+   "pages": [
+    "charettegen5/vie.htm",
+    "charettegen5/lorrain.htm"
+   ]
+  },
+  {
+   "id": "kPBVMWL7vis",
+   "title": "06 - Marguerite Bourgeoys (1re partie)",
+   "playlist": "Charette, génération 5 — Jean-Baptiste",
+   "pages": [
+    "charettegen5/marguerite.htm"
+   ]
+  },
+  {
+   "id": "lA7sJSOpkOQ",
+   "title": "07 - Marguerite Bourgeoys (2e partie)",
+   "playlist": "Charette, génération 5 — Jean-Baptiste",
+   "pages": [
+    "charettegen5/marguerite.htm"
+   ]
+  },
+  {
+   "id": "yJCF0DLx0sc",
+   "title": "08 - La descendance de Jean-Baptiste",
+   "playlist": "Charette, génération 5 — Jean-Baptiste",
+   "pages": [
+    "charettegen5/descendance.htm"
+   ]
+  },
+  {
+   "id": "PxLSvN6MMhY",
+   "title": "09 - Les dernières années de la Nouvelle-France (1re partie)",
+   "playlist": "Charette, génération 5 — Jean-Baptiste",
+   "pages": [
+    "charettegen5/cle1.htm"
+   ]
+  },
+  {
+   "id": "E4MFzGDmz6Q",
+   "title": "10 - Les dernières années de la Nouvelle-France (2e partie)",
+   "playlist": "Charette, génération 5 — Jean-Baptiste",
+   "pages": [
+    "charettegen5/cle1.htm"
+   ]
+  },
+  {
+   "id": "LDxslYi6nxM",
+   "title": "11 - Les surprises du régime militaire, 1759-1764 (1re partie)",
+   "playlist": "Charette, génération 5 — Jean-Baptiste",
+   "pages": [
+    "charettegen5/cle2.htm"
+   ]
+  },
+  {
+   "id": "E5-nkQQvvTc",
+   "title": "12 - Les surprises du régime militaire, 1759-1764 (2e partie)",
+   "playlist": "Charette, génération 5 — Jean-Baptiste",
+   "pages": [
+    "charettegen5/cle2.htm"
+   ]
+  },
+  {
+   "id": "mt8makxOYkY",
+   "title": "13 - Le régime anglais (1re partie)",
+   "playlist": "Charette, génération 5 — Jean-Baptiste",
+   "pages": [
+    "charettegen5/cle3.htm"
+   ]
+  },
+  {
+   "id": "piK0IdYnIAw",
+   "title": "14 - Le régime anglais (2e partie)",
+   "playlist": "Charette, génération 5 — Jean-Baptiste",
+   "pages": [
+    "charettegen5/cle3.htm"
+   ]
+  },
+  {
+   "id": "azYZm-7MJbg",
+   "title": "15 - La bande à Bigot (1re partie)",
+   "playlist": "Charette, génération 5 — Jean-Baptiste",
+   "pages": [
+    "charettegen5/bigot.htm"
+   ]
+  },
+  {
+   "id": "_Pi53FKrVE0",
+   "title": "16 - La bande à Bigot (2e partie)",
+   "playlist": "Charette, génération 5 — Jean-Baptiste",
+   "pages": [
+    "charettegen5/bigot.htm"
+   ]
+  },
+  {
+   "id": "5sYP7B9VW3o",
+   "title": "01 - La dernière génération au Sault-au-Récollet",
+   "playlist": "Charette, génération 6 — Jacques",
+   "pages": [
+    "charettegen6/index.html",
+    "charettegen6/vie.htm"
+   ]
+  },
+  {
+   "id": "iczs3keNa4A",
+   "title": "02 - La descendance de Jacques",
+   "playlist": "Charette, génération 6 — Jacques",
+   "pages": [
+    "charettegen6/descendance.htm",
+    "charettegen6/cle1.htm"
+   ]
+  },
+  {
+   "id": "0VsncpgoCas",
+   "title": "03 - Loyalistes",
+   "playlist": "Charette, génération 6 — Jacques",
+   "pages": [
+    "charettegen6/cle2.htm"
+   ]
+  },
+  {
+   "id": "7lOt1U3oNfY",
+   "title": "04 - Le vent des Lumières souffle aussi au Canada",
+   "playlist": "Charette, génération 6 — Jacques",
+   "pages": [
+    "charettegen6/cle3.htm"
+   ]
+  },
+  {
+   "id": "n58SdThl0MY",
+   "title": "01 - Jacques naît à Saint-Laurent",
+   "playlist": "Charette, génération 7 — Jacques",
+   "pages": [
+    "charettegen7/index.html",
+    "charettegen7/vie.htm"
+   ]
+  },
+  {
+   "id": "st3aDrMGlTA",
+   "title": "02 - La descendance de Jacques",
+   "playlist": "Charette, génération 7 — Jacques",
+   "pages": [
+    "charettegen7/descendance.htm",
+    "charettegen7/cle1.htm"
+   ]
+  },
+  {
+   "id": "yeO8yZinEUs",
+   "title": "03 - Louis-Joseph Papineau",
+   "playlist": "Charette, génération 7 — Jacques",
+   "pages": [
+    "charettegen7/cle2.htm"
+   ]
+  },
+  {
+   "id": "794DA1CMXPQ",
+   "title": "04 - Haut-Canada, 1837-1838",
+   "playlist": "Charette, génération 7 — Jacques",
+   "pages": [
+    "charettegen7/cle3.htm"
+   ]
+  },
+  {
+   "id": "mLEON6oAXKI",
+   "title": "01 - Alphonse et Rosianne",
+   "playlist": "Charette, générations 8 et 9 — Les deux Alphonse",
+   "pages": [
+    "charettegen8-9/index.html",
+    "charettegen8-9/alph1.htm",
+    "charettegen8-9/rosi_jeune.htm"
+   ]
+  },
+  {
+   "id": "cJMquGQ4mYo",
+   "title": "02 - Alphonse et Marie",
+   "playlist": "Charette, générations 8 et 9 — Les deux Alphonse",
+   "pages": [
+    "charettegen8-9/alph2.htm",
+    "charettegen8-9/alph2_jeune.htm",
+    "charettegen8-9/marie_jeune.htm",
+    "charettegen8-9/pierre.htm",
+    "charettegen8-9/glissade.htm",
+    "charettegen8-9/st-henri.htm"
+   ]
+  },
+  {
+   "id": "U04XDa-CAhE",
+   "title": "01 - Quelques mots sur la famille de Marie-Anna",
+   "playlist": "Charette, génération 10 — Rosario Charette et Marie-Anna Caron",
+   "pages": [
+    "charettegen10/index.html",
+    "charettegen10/enfance.htm"
+   ]
+  },
+  {
+   "id": "4qcIalr8ORM",
+   "title": "02 - Grippe espagnole",
+   "playlist": "Charette, génération 10 — Rosario Charette et Marie-Anna Caron",
+   "pages": [
+    "charettegen10/m_a-ros.htm"
+   ]
+  },
+  {
+   "id": "T4Uj9DyzT1Q",
+   "title": "03 - La descendance de Marie-Anna et Rosario",
+   "playlist": "Charette, génération 10 — Rosario Charette et Marie-Anna Caron",
+   "pages": [
+    "charettegen10/descendance.htm"
+   ]
+  },
+  {
+   "id": "4IP2f2udbac",
+   "title": "01 - Générations 11 à 14",
+   "playlist": "Charette, générations 11 à 14 — Gérard Charette et ses descendants",
+   "pages": [
+    "charettegen11/index.html",
+    "charette/gen12.htm",
+    "charette/gen13.htm",
+    "charette/gen14.htm"
+   ]
+  },
+  {
+   "id": "_hJRtYU6USw",
+   "title": "Deux vies en parallèle",
+   "playlist": "Deux vies en parallèle",
+   "pages": [
+    "2vies/index.html"
+   ]
+  }
+ ]
+}

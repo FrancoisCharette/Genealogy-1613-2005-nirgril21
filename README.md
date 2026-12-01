@@ -44,6 +44,12 @@ Source: `D:\OneDrive\pictures\Archives\Nicoles sites Web` (copied, never modifie
 
 Not included: the `Vidéos` folder (3.8 GB) and `Archives ZoneCharette - tous les sites.pdf` (133 MB, over GitHub's 100 MB file limit).
 
+## Vidéos YouTube / YouTube videos
+
+*FR —* Les vidéos narrées tirées de ces sites sont sur la chaîne YouTube « Nicole Genealogy » (non répertoriées). Chaque page qui a servi à une vidéo affiche en bas à gauche un lien vers cette vidéo et vers la série complète; la page d'accueil donne le lien de chaque série. Ces liens sont ajoutés par `python tools/video_links.py` à partir de `tools/video_links.json` (à relancer si les pages sont régénérées).
+
+*EN —* The narrated videos made from these sites are on the "Nicole Genealogy" YouTube channel (unlisted). Each page used for a video shows, bottom left, a link to that video and to the whole series; the home page links each series. The links are added by `python tools/video_links.py` from `tools/video_links.json` (re-run it if pages are regenerated).
+
 ## Preview locally
 
 ```
